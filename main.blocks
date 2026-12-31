@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="n/[dScjWuQkCzy.zTtf(">mySprite</variable><variable type="KIND_SpriteKind" id="pioSc2yo0{]T@g^9[Bic">Player</variable><variable type="KIND_SpriteKind" id=".6hX5al5^leM+l2=[rQ,">Projectile</variable><variable type="KIND_SpriteKind" id=")qVa2wO,%,XoGuupmfso">Food</variable><variable type="KIND_SpriteKind" id="8FB@^4W8fyw7NO%rVLRM">Enemy</variable></variables><block type="pxt-on-start" id="yTt|!m-M[c4y99M4FnBM" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="oGGDNxk=WWwMLo}Z+!39"><field name="VAR" id="n/[dScjWuQkCzy.zTtf(">mySprite</field><value name="VALUE"><shadow type="math_number" id="nCKh98!!5sWgHLFiu)6;"><field name="NUM">0</field></shadow><block type="spritescreate" id="q~6*jn+fI=XKtZXn`4uc"><value name="img"><shadow type="screen_image_picker" id="o,sos%~MQUVMTW=[W1z3"><field name="img">img`
+2 3 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
+2 3 3 3 2 2 2 2 2 2 2 2 2 3 3 3 
+2 2 3 3 2 2 2 2 2 2 2 3 3 2 2 3 
+2 3 f f 3 3 3 2 2 2 3 3 2 2 2 3 
+2 3 f 3 3 3 3 3 2 3 3 2 2 2 2 3 
+2 3 3 2 2 2 2 3 3 3 2 2 2 2 2 3 
+2 3 3 3 3 2 2 3 3 3 2 2 2 2 2 3 
+3 3 3 f f 3 3 3 2 3 3 2 2 2 2 3 
+3 3 3 3 3 3 3 3 3 3 2 3 2 2 3 2 
+3 3 3 3 3 3 2 2 3 3 3 2 3 3 2 2 
+3 3 3 2 3 2 2 2 3 3 3 3 3 3 3 2 
+2 3 3 3 3 2 2 2 3 f f 3 3 3 3 2 
+2 3 3 f f 3 3 3 3 3 3 3 3 3 3 3 
+2 2 3 3 3 3 3 3 3 2 3 3 2 2 2 2 
+2 2 2 2 2 2 2 2 3 2 3 2 2 2 2 2 
+2 2 2 2 2 2 2 2 3 3 3 2 2 2 2 2 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="Iui5*`xvNu]^nW7S(g7["><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="f*P.uITWR[29b=DGnlgy"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="?=M3gT@ifNB2dklhJBsW"><field name="VAR" id="n/[dScjWuQkCzy.zTtf(">mySprite</field></block></value><value name="value"><shadow type="math_number" id="(mlI1.cA.N{v/GNybImN"><field name="NUM">350</field></shadow></value></block></next></block></statement></block></xml>
